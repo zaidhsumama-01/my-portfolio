@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">BloodLink donor search concept</title>
+  <desc id="description">A UI concept for searching blood donors by location and blood group.</desc>
+  <rect width="960" height="600" fill="#f3f5f8"/>
+  <rect x="76" y="46" width="808" height="508" rx="26" fill="#fff"/>
+  <path d="M76 72a26 26 0 0 1 26-26h756a26 26 0 0 1 26 26v52H76z" fill="#fff"/>
+  <path d="M117 78c-14-17-40 1-27 19l27 27 27-27c13-18-13-36-27-19z" fill="#e84b55"/>
+  <text x="155" y="91" fill="#18202d" font-family="Arial,sans-serif" font-size="23" font-weight="700">BLOODLINK</text>
+  <text x="646" y="89" fill="#626b80" font-family="Arial,sans-serif" font-size="15">How it works</text>
+  <rect x="758" y="65" width="94" height="39" rx="12" fill="#e84b55"/>
+  <text x="780" y="90" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700">Sign in</text>
+  <path d="M76 124h808" stroke="#e8ebf0"/>
+  <text x="124" y="188" fill="#18202d" font-family="Arial,sans-serif" font-size="34" font-weight="700">Find blood donors</text>
+  <text x="124" y="218" fill="#687386" font-family="Arial,sans-serif" font-size="16">Search nearby donors and send a request when you need help.</text>
+  <rect x="124" y="246" width="712" height="68" rx="15" fill="#fff" stroke="#dfe4eb" stroke-width="2"/>
+  <circle cx="158" cy="279" r="13" fill="none" stroke="#8993a3" stroke-width="3"/>
+  <path d="m168 289 10 10" stroke="#8993a3" stroke-linecap="round" stroke-width="3"/>
+  <text x="193" y="285" fill="#8993a3" font-family="Arial,sans-serif" font-size="16">Search by city or area</text>
+  <rect x="574" y="258" width="105" height="44" rx="11" fill="#fff3f3" stroke="#f4cccc"/>
+  <text x="598" y="286" fill="#d63f4a" font-family="Arial,sans-serif" font-size="18" font-weight="700">A +</text>
+  <rect x="693" y="258" width="125" height="44" rx="11" fill="#e84b55"/>
+  <text x="721" y="286" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">Search</text>
+  <text x="124" y="357" fill="#18202d" font-family="Arial,sans-serif" font-size="19" font-weight="700">Available donors</text>
+  <text x="747" y="357" fill="#e84b55" font-family="Arial,sans-serif" font-size="14" font-weight="700">View all</text>
+  <rect x="124" y="378" width="342" height="128" rx="16" fill="#fff" stroke="#e5e8ee" stroke-width="2"/>
+  <circle cx="166" cy="420" r="23" fill="#fff0f0"/>
+  <text x="153" y="427" fill="#d9424d" font-family="Arial,sans-serif" font-size="16" font-weight="700">A+</text>
+  <text x="204" y="414" fill="#18202d" font-family="Arial,sans-serif" font-size="16" font-weight="700">Available donor</text>
+  <text x="204" y="438" fill="#687386" font-family="Arial,sans-serif" font-size="13">Nearby · Last donation: 4 months ago</text>
+  <rect x="204" y="455" width="118" height="32" rx="9" fill="#e84b55"/>
+  <text x="225" y="476" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">Send request</text>
+  <rect x="494" y="378" width="342" height="128" rx="16" fill="#fff" stroke="#e5e8ee" stroke-width="2"/>
+  <circle cx="536" cy="420" r="23" fill="#fff0f0"/>
+  <text x="520" y="427" fill="#d9424d" font-family="Arial,sans-serif" font-size="16" font-weight="700">O+</text>
+  <text x="574" y="414" fill="#18202d" font-family="Arial,sans-serif" font-size="16" font-weight="700">Available donor</text>
+  <text x="574" y="438" fill="#687386" font-family="Arial,sans-serif" font-size="13">Nearby · Profile verified</text>
+  <rect x="574" y="455" width="118" height="32" rx="9" fill="#e84b55"/>
+  <text x="595" y="476" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">Send request</text>
+</svg>

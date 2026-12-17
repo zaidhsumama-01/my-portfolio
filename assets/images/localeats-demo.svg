@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">LocalEats food ordering demo</title>
+  <desc id="description">An illustrative food-ordering app with restaurant cards, menu items and an order summary.</desc>
+  <rect width="960" height="600" fill="#f6f1ec"/>
+  <rect x="72" y="38" width="816" height="524" rx="26" fill="#fff"/>
+  <rect x="72" y="38" width="816" height="70" rx="26" fill="#fff"/>
+  <path d="M72 82h816v26H72z" fill="#fff"/>
+  <circle cx="119" cy="73" r="20" fill="#f26b4f"/>
+  <path d="M108 75c8-19 18-19 26 0-5 10-21 10-26 0z" fill="#fff2df"/>
+  <text x="151" y="80" fill="#252b36" font-family="Arial,sans-serif" font-size="21" font-weight="700">LocalEats</text>
+  <rect x="675" y="53" width="170" height="40" rx="13" fill="#f7f4f1"/>
+  <circle cx="698" cy="73" r="8" fill="none" stroke="#8c929c" stroke-width="2"/>
+  <path d="m704 79 6 6" stroke="#8c929c" stroke-linecap="round" stroke-width="2"/>
+  <text x="720" y="78" fill="#8c929c" font-family="Arial,sans-serif" font-size="12">Search dishes</text>
+  <text x="112" y="151" fill="#252b36" font-family="Arial,sans-serif" font-size="25" font-weight="700">Good food, close to home</text>
+  <text x="112" y="176" fill="#858b95" font-family="Arial,sans-serif" font-size="13">Discover something delicious nearby.</text>
+  <rect x="112" y="196" width="710" height="42" rx="12" fill="#fff7f2"/>
+  <text x="132" y="222" fill="#f26b4f" font-family="Arial,sans-serif" font-size="13" font-weight="700">Popular near you</text>
+  <text x="723" y="222" fill="#777f8b" font-family="Arial,sans-serif" font-size="12">View all  →</text>
+  <rect x="112" y="255" width="213" height="176" rx="16" fill="#fff" stroke="#ece8e4" stroke-width="2"/>
+  <rect x="124" y="267" width="189" height="89" rx="12" fill="#f8d7b4"/>
+  <circle cx="218" cy="311" r="31" fill="#f7efcf"/>
+  <circle cx="204" cy="302" r="7" fill="#5a9a5d"/>
+  <circle cx="226" cy="316" r="8" fill="#d64e3e"/>
+  <circle cx="235" cy="297" r="6" fill="#e9a845"/>
+  <text x="128" y="381" fill="#252b36" font-family="Arial,sans-serif" font-size="14" font-weight="700">Ceylon Kitchen</text>
+  <text x="128" y="404" fill="#858b95" font-family="Arial,sans-serif" font-size="12">Rice bowls · 20-30 min</text>
+  <rect x="270" y="369" width="35" height="24" rx="8" fill="#e8f6eb"/>
+  <text x="279" y="386" fill="#3f8d58" font-family="Arial,sans-serif" font-size="11" font-weight="700">4.8</text>
+  <rect x="346" y="255" width="213" height="176" rx="16" fill="#fff" stroke="#ece8e4" stroke-width="2"/>
+  <rect x="358" y="267" width="189" height="89" rx="12" fill="#f8c5a5"/>
+  <circle cx="452" cy="311" r="31" fill="#fff0d3"/>
+  <ellipse cx="452" cy="311" rx="23" ry="15" fill="#cf713f"/>
+  <circle cx="443" cy="307" r="4" fill="#78a554"/>
+  <circle cx="458" cy="315" r="4" fill="#eec15f"/>
+  <text x="362" y="381" fill="#252b36" font-family="Arial,sans-serif" font-size="14" font-weight="700">Spice Route</text>
+  <text x="362" y="404" fill="#858b95" font-family="Arial,sans-serif" font-size="12">Curry &amp; kottu · 25-35 min</text>
+  <rect x="504" y="369" width="35" height="24" rx="8" fill="#e8f6eb"/>
+  <text x="513" y="386" fill="#3f8d58" font-family="Arial,sans-serif" font-size="11" font-weight="700">4.7</text>
+  <rect x="580" y="255" width="242" height="276" rx="16" fill="#fff" stroke="#ece8e4" stroke-width="2"/>
+  <text x="602" y="287" fill="#252b36" font-family="Arial,sans-serif" font-size="16" font-weight="700">Your order</text>
+  <text x="602" y="314" fill="#858b95" font-family="Arial,sans-serif" font-size="12">Ceylon Kitchen</text>
+  <path d="M602 331h198" stroke="#eee9e5"/>
+  <text x="602" y="359" fill="#454b55" font-family="Arial,sans-serif" font-size="12">Chicken rice bowl</text>
+  <text x="766" y="359" fill="#454b55" font-family="Arial,sans-serif" font-size="12">$ 8.50</text>
+  <text x="602" y="386" fill="#454b55" font-family="Arial,sans-serif" font-size="12">Fresh lime juice</text>
+  <text x="766" y="386" fill="#454b55" font-family="Arial,sans-serif" font-size="12">$ 2.00</text>
+  <path d="M602 405h198" stroke="#eee9e5"/>
+  <text x="602" y="432" fill="#252b36" font-family="Arial,sans-serif" font-size="13" font-weight="700">Total</text>
+  <text x="756" y="432" fill="#252b36" font-family="Arial,sans-serif" font-size="13" font-weight="700">$ 10.50</text>
+  <rect x="602" y="454" width="198" height="45" rx="12" fill="#f26b4f"/>
+  <text x="658" y="482" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">Track your order</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">ExamGuard prototype concept</title>
+  <desc id="description">A concept diagram of an ESP8266 Wi-Fi scanner, OLED summary and red and green status LEDs.</desc>
+  <rect width="960" height="600" fill="#edf2f7"/>
+  <rect x="58" y="42" width="844" height="516" rx="26" fill="#fff"/>
+  <text x="100" y="102" fill="#172b4d" font-family="Arial,sans-serif" font-size="29" font-weight="700">ExamGuard</text>
+  <text x="100" y="132" fill="#68768b" font-family="Arial,sans-serif" font-size="15">Wi-Fi signal detection and alert concept</text>
+  <rect x="100" y="180" width="236" height="206" rx="18" fill="#f3f6fa" stroke="#dbe3ec" stroke-width="2"/>
+  <rect x="126" y="208" width="184" height="96" rx="12" fill="#245b91"/>
+  <rect x="146" y="226" width="144" height="60" rx="6" fill="#172b4d"/>
+  <text x="170" y="252" fill="#d5e8ff" font-family="Arial,sans-serif" font-size="15" font-weight="700">NodeMCU</text>
+  <text x="166" y="274" fill="#d5e8ff" font-family="Arial,sans-serif" font-size="13">ESP8266</text>
+  <text x="127" y="338" fill="#172b4d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Wi-Fi scanner</text>
+  <text x="127" y="361" fill="#68768b" font-family="Arial,sans-serif" font-size="13">Network count + RSSI</text>
+  <path d="M354 282h66" stroke="#728198" stroke-linecap="round" stroke-width="4"/>
+  <path d="m408 270 16 12-16 12" fill="none" stroke="#728198" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <text x="358" y="259" fill="#68768b" font-family="Arial,sans-serif" font-size="12">scan results</text>
+  <rect x="430" y="180" width="286" height="206" rx="18" fill="#f3f6fa" stroke="#dbe3ec" stroke-width="2"/>
+  <rect x="459" y="210" width="228" height="126" rx="12" fill="#172b4d"/>
+  <text x="484" y="242" fill="#55dccb" font-family="Arial,sans-serif" font-size="14" font-weight="700">EXAMGUARD STATUS</text>
+  <text x="484" y="276" fill="#fff" font-family="Arial,sans-serif" font-size="16">Total networks</text>
+  <text x="629" y="276" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700">14</text>
+  <text x="484" y="303" fill="#fff" font-family="Arial,sans-serif" font-size="16">New networks</text>
+  <text x="629" y="303" fill="#ffb5a8" font-family="Arial,sans-serif" font-size="16" font-weight="700">2</text>
+  <text x="484" y="328" fill="#b9c9dd" font-family="Arial,sans-serif" font-size="12">Strongest RSSI: -42 dBm</text>
+  <text x="496" y="363" fill="#172b4d" font-family="Arial,sans-serif" font-size="14" font-weight="700">0.96-inch OLED summary</text>
+  <path d="M734 282h46" stroke="#728198" stroke-linecap="round" stroke-width="4"/>
+  <path d="m768 270 16 12-16 12" fill="none" stroke="#728198" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="794" y="180" width="72" height="206" rx="18" fill="#f3f6fa" stroke="#dbe3ec" stroke-width="2"/>
+  <circle cx="830" cy="247" r="20" fill="#f15b5b"/>
+  <circle cx="830" cy="247" r="8" fill="#fff" opacity=".8"/>
+  <text x="807" y="282" fill="#68768b" font-family="Arial,sans-serif" font-size="11">Alert</text>
+  <circle cx="830" cy="326" r="20" fill="#4ab77a"/>
+  <circle cx="830" cy="326" r="8" fill="#fff" opacity=".8"/>
+  <text x="801" y="361" fill="#68768b" font-family="Arial,sans-serif" font-size="11">Normal</text>
+  <rect x="100" y="420" width="766" height="88" rx="16" fill="#f5f8fb"/>
+  <text x="126" y="454" fill="#172b4d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Proposed flow</text>
+  <text x="126" y="482" fill="#526176" font-family="Arial,sans-serif" font-size="14">Learn baseline</text>
+  <text x="246" y="482" fill="#55a6a0" font-family="Arial,sans-serif" font-size="18">→</text>
+  <text x="272" y="482" fill="#526176" font-family="Arial,sans-serif" font-size="14">Scan Wi-Fi</text>
+  <text x="376" y="482" fill="#55a6a0" font-family="Arial,sans-serif" font-size="18">→</text>
+  <text x="402" y="482" fill="#526176" font-family="Arial,sans-serif" font-size="14">Compare</text>
+  <text x="490" y="482" fill="#55a6a0" font-family="Arial,sans-serif" font-size="18">→</text>
+  <text x="516" y="482" fill="#526176" font-family="Arial,sans-serif" font-size="14">Display summary</text>
+  <text x="664" y="482" fill="#55a6a0" font-family="Arial,sans-serif" font-size="18">→</text>
+  <text x="690" y="482" fill="#526176" font-family="Arial,sans-serif" font-size="14">LED alert</text>
+</svg>

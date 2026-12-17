@@ -1,0 +1,128 @@
+[
+  {
+    "id": "examguard",
+    "title": "ExamGuard: An Interactive Wi-Fi Signal Detection and Alert System for Examination Halls",
+    "category": "Embedded Systems",
+    "summary": "A Group 21 HCI proposal for a low-cost ESP8266 prototype that summarizes nearby Wi-Fi activity to support examination-hall invigilators.",
+    "problem": "Unauthorized use of wireless devices can compromise exam integrity, while visual checks may miss hidden phones. Wi-Fi scanning can provide nearby network and signal-strength information, but cannot identify a person or detect every device.",
+    "contribution": "Fawwas Sumama's listed role in the group proposal is Testing & Evaluation. Planned tests cover detected network counts, RSSI response, new-network alerts and usability. The project is a proposal for a prototype, not a claim that the system identifies specific people or every phone.",
+    "details": [
+      {
+        "heading": "Project overview",
+        "text": "Group 21 mini group project proposal for Human Computer Interaction, course TICT 2153 (T). ExamGuard is a proposed physical Wi-Fi signal detection and alert system for examination halls."
+      },
+      {
+        "heading": "Target users",
+        "text": "Examination invigilators, lecturers, school supervisors and examination administrators who need a portable, readable-at-a-glance visual aid that does not require specialist networking knowledge."
+      },
+      {
+        "heading": "Proposed solution",
+        "text": "A NodeMCU ESP8266 scans nearby 2.4 GHz Wi-Fi networks and measures RSSI signal strength. It can learn a baseline environment at startup and flag newly appearing networks in later scans."
+      },
+      {
+        "heading": "Key features",
+        "text": "Wi-Fi network counting and RSSI monitoring; baseline and new-network detection; a 0.96-inch OLED summary of total networks, new networks and strongest RSSI; and red/green LED alerts. The summary remains useful when many networks are present."
+      },
+      {
+        "heading": "Limitations",
+        "text": "The prototype can highlight strong or newly appearing Wi-Fi sources, but it does not identify a specific person, application or every phone. Devices with Wi-Fi disabled or using cellular-only communication may not be detected."
+      },
+      {
+        "heading": "Design thinking and my role",
+        "text": "The proposal covers empathize, define, ideate, prototype and test stages. Fawwas Sumama is listed for Testing & Evaluation; planned tests assess network counts, RSSI response, new-network alerts and usability."
+      },
+      {
+        "heading": "Feasibility and expected impact",
+        "text": "The proposed build uses a NodeMCU ESP8266, OLED, LEDs, resistors, breadboard, jumper wires, USB power and Arduino IDE. It aims to offer invigilators a low-cost visual aid for awareness of nearby Wi-Fi activity, not guaranteed phone detection."
+      },
+      {
+        "heading": "Product concept",
+        "text": "Learn baseline → scan Wi-Fi → compare networks → display a summary → show an LED alert."
+      }
+    ],
+    "tools": ["NodeMCU ESP8266", "0.96-inch OLED", "Wi-Fi RSSI"],
+    "screenshot": "assets/images/examguard-project.svg",
+    "screenshotWebp": null,
+    "alt": "ExamGuard concept diagram showing an ESP8266 Wi-Fi scanner, OLED network summary and alert LEDs.",
+    "github": "https://github.com/zaidhsumama-01",
+    "live": null
+  },
+  {
+    "id": "bloodlink",
+    "title": "BloodLink - Blood Donation & Donor Connection Platform",
+    "category": "UI/UX Design",
+    "summary": "A Figma UI/UX project for connecting blood donors with recipients and simplifying urgent blood requests.",
+    "problem": "Finding a suitable blood donor quickly can be difficult during emergencies. Traditional search methods are often slow and make it hard to identify available donors by blood group.",
+    "contribution": "For TICT2153(P) - UI/UX Design, designed a donor-search experience for donors, recipients, hospitals and blood banks. The work covered user research and competitive analysis, journey mapping, information architecture, wireframes, visual design and high-fidelity interfaces. The Figma prototype demonstrates selecting a blood group, viewing suitable donors and sending a donation request.",
+    "details": [
+      {
+        "heading": "Project overview",
+        "text": "BloodLink is a UI/UX design project focused on a user-friendly blood donation platform that connects donors with people who need blood."
+      },
+      {
+        "heading": "Proposed solution",
+        "text": "The centralized platform simplifies blood donor searches and blood group selection, helps users view suitable donor profiles, and provides a convenient donation-request process with a focus on emergencies and overall usability."
+      },
+      {
+        "heading": "Target users",
+        "text": "Blood donors who want to make their availability known; recipients searching for a suitable blood group; and healthcare organizations such as hospitals and blood banks."
+      },
+      {
+        "heading": "User research and competitive analysis",
+        "text": "Existing solutions were reviewed to understand their strengths, weaknesses and usability. The research highlighted opportunities for simpler navigation, accessible donor information and a straightforward request process."
+      },
+      {
+        "heading": "User journey",
+        "text": "Open BloodLink → navigate to Search Blood → select a blood group → view available donor profiles → choose a suitable donor → send a donation request."
+      },
+      {
+        "heading": "Information architecture",
+        "text": "A sitemap organizes the platform's main sections and functions so users can reach important features without unnecessary navigation."
+      },
+      {
+        "heading": "Wireframing",
+        "text": "Initial sketches and wireframes planned the page layouts, screen structure and interactions before the final visual interfaces were created."
+      },
+      {
+        "heading": "Visual design and final interfaces",
+        "text": "The interface design applies a consistent colour palette, typography, UI components, layouts, visual hierarchy and user-friendly navigation. High-fidelity screens demonstrate the main interactions and platform flow."
+      },
+      {
+        "heading": "Interactive prototype",
+        "text": "The Figma prototype demonstrates the primary flow: Home → Search Blood → Select Blood Group → View Donors → Send Request."
+      },
+      {
+        "heading": "Project objectives",
+        "text": "Improve access to blood donor searches, simplify donation requests, create an intuitive interface, apply UI/UX principles, and gain practical experience in research, wireframing and prototyping."
+      },
+      {
+        "heading": "Skills demonstrated",
+        "text": "UI/UX design, user research, persona development, competitive analysis, user journey mapping, information architecture, wireframing, visual design, high-fidelity prototyping and Figma."
+      },
+      {
+        "heading": "Conclusion",
+        "text": "BloodLink applies the UI/UX process from identifying user problems and conducting research through high-fidelity design and interactive prototyping. It explores how thoughtful digital design can make blood donation and donor searches simpler, more accessible and convenient."
+      }
+    ],
+    "tools": ["Figma", "UI/UX Design", "Interactive Prototype"],
+    "screenshot": "assets/images/bloodlink-project.svg",
+    "screenshotWebp": null,
+    "alt": "BloodLink concept interface showing a blood donor search, blood group filters and donor cards.",
+    "github": "https://github.com/zaidhsumama-01",
+    "live": null
+  },
+  {
+    "id": "campusconnect-demo",
+    "title": "CampusConnect - Student Services App",
+    "category": "Mobile",
+    "summary": "An illustrative mobile-app demo concept for finding campus announcements, schedules and student services in one place.",
+    "problem": "Students may have to check different channels for campus updates and everyday services. This sample concept explores a more centralized mobile experience.",
+    "contribution": "Created as a demo concept to show a simple student dashboard, quick links to campus services and a clear announcements and timetable flow. The screens are illustrative and do not represent a deployed product.",
+    "tools": ["Demo Concept", "Mobile UI", "Student Services"],
+    "screenshot": "assets/images/campusconnect-demo.svg",
+    "screenshotWebp": null,
+    "alt": "Illustrative CampusConnect app screen with campus announcements, a timetable and service shortcuts.",
+    "github": "https://github.com/zaidhsumama-01",
+    "live": null
+  }
+]

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">CampusConnect app demo</title>
+  <desc id="description">An illustrative student app dashboard with campus announcements, a timetable and service shortcuts.</desc>
+  <rect width="960" height="600" fill="#eaf0f5"/>
+  <rect x="76" y="42" width="808" height="516" rx="26" fill="#fff"/>
+  <rect x="76" y="42" width="185" height="516" rx="26" fill="#172b4d"/>
+  <path d="M235 42h26v516h-26z" fill="#172b4d"/>
+  <circle cx="119" cy="94" r="20" fill="#55dccb"/>
+  <path d="M109 94h20M119 84v20" stroke="#172b4d" stroke-linecap="round" stroke-width="4"/>
+  <text x="150" y="101" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">CampusConnect</text>
+  <rect x="98" y="150" width="142" height="42" rx="12" fill="#294469"/>
+  <circle cx="119" cy="171" r="6" fill="#55dccb"/>
+  <text x="136" y="176" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700">Dashboard</text>
+  <text x="119" y="228" fill="#bdc8d8" font-family="Arial,sans-serif" font-size="14">Timetable</text>
+  <text x="119" y="272" fill="#bdc8d8" font-family="Arial,sans-serif" font-size="14">Announcements</text>
+  <text x="119" y="316" fill="#bdc8d8" font-family="Arial,sans-serif" font-size="14">Campus services</text>
+  <circle cx="119" cy="505" r="17" fill="#405778"/>
+  <text x="146" y="510" fill="#fff" font-family="Arial,sans-serif" font-size="13">Student profile</text>
+  <text x="298" y="105" fill="#172b4d" font-family="Arial,sans-serif" font-size="26" font-weight="700">Good morning!</text>
+  <text x="298" y="132" fill="#748196" font-family="Arial,sans-serif" font-size="14">Your campus at a glance.</text>
+  <rect x="298" y="158" width="540" height="112" rx="18" fill="#e8f8f5"/>
+  <text x="324" y="196" fill="#177b70" font-family="Arial,sans-serif" font-size="13" font-weight="700">NEXT ON YOUR TIMETABLE</text>
+  <text x="324" y="228" fill="#172b4d" font-family="Arial,sans-serif" font-size="20" font-weight="700">Web Engineering</text>
+  <text x="324" y="250" fill="#748196" font-family="Arial,sans-serif" font-size="13">10:00 AM · ICT Laboratory</text>
+  <circle cx="782" cy="214" r="29" fill="#55dccb"/>
+  <path d="M770 214h24M782 202v24" stroke="#fff" stroke-linecap="round" stroke-width="4"/>
+  <text x="298" y="316" fill="#172b4d" font-family="Arial,sans-serif" font-size="18" font-weight="700">Quick access</text>
+  <rect x="298" y="336" width="164" height="76" rx="14" fill="#f3f5fa"/>
+  <rect x="480" y="336" width="164" height="76" rx="14" fill="#f3f5fa"/>
+  <rect x="662" y="336" width="176" height="76" rx="14" fill="#f3f5fa"/>
+  <circle cx="324" cy="361" r="10" fill="#7465e8"/>
+  <text x="342" y="366" fill="#172b4d" font-family="Arial,sans-serif" font-size="13" font-weight="700">Library</text>
+  <text x="318" y="393" fill="#748196" font-family="Arial,sans-serif" font-size="11">Find resources</text>
+  <circle cx="506" cy="361" r="10" fill="#55a6dc"/>
+  <text x="524" y="366" fill="#172b4d" font-family="Arial,sans-serif" font-size="13" font-weight="700">Events</text>
+  <text x="500" y="393" fill="#748196" font-family="Arial,sans-serif" font-size="11">See what's on</text>
+  <circle cx="688" cy="361" r="10" fill="#f0b653"/>
+  <text x="706" y="366" fill="#172b4d" font-family="Arial,sans-serif" font-size="13" font-weight="700">Student help</text>
+  <text x="682" y="393" fill="#748196" font-family="Arial,sans-serif" font-size="11">Get support</text>
+  <text x="298" y="458" fill="#172b4d" font-family="Arial,sans-serif" font-size="17" font-weight="700">Campus update</text>
+  <rect x="298" y="475" width="540" height="52" rx="12" fill="#fff8e9"/>
+  <circle cx="322" cy="501" r="7" fill="#f0b653"/>
+  <text x="340" y="497" fill="#45536a" font-family="Arial,sans-serif" font-size="12" font-weight="700">Library hours updated</text>
+  <text x="340" y="515" fill="#748196" font-family="Arial,sans-serif" font-size="11">Check the latest campus notice for details.</text>
+</svg>
